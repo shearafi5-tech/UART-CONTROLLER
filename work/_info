@@ -1,0 +1,182 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/cl4
+T_opt
+!s110 1785411032
+V04Bbz[4h0jnS=YO^T;mYm3
+Z2 04 7 4 work uart_tb fast 0
+=1-000ae431a4f1-6a6b35d8-8e1d5-10b54
+Z3 !s124 OEM100
+Z4 o-quiet -auto_acc_if_foreign -work work -debugdb
+Z5 tCvgOpt 0
+n@_opt
+Z6 OL;O;2021.2_1;73
+T_opt1
+!s110 1785322000
+VCVOJoHkSoVj3Ml5PF]`LR0
+R2
+=1-000ae431a4f1-6a69da10-1b942-1e0a
+R3
+R4
+R5
+n@_opt1
+R6
+R1
+T_opt2
+!s110 1785411005
+VUHKdAca>b19cm]WlG_Q2R3
+R2
+=1-000ae431a4f1-6a6b35bd-7686c-10ab2
+R3
+o-quiet -auto_acc_if_foreign -work work +acc
+R5
+n@_opt2
+R6
+R1
+vbaud_gen
+Z7 !s110 1785410990
+!i10b 1
+!s100 E<h8?eAh<0V[7lNl^]37h2
+I^1a[>C3`hJoKz[=zeI1Rg2
+Z8 d/home/cl4/workings/uart sim
+Z9 w1785410984
+Z10 8/home/cl4/workings/uart sim/uart.v
+Z11 F/home/cl4/workings/uart sim/uart.v
+!i122 5
+L0 1 37
+Z12 VDg1SIo80bB@j0V0VzS_@n1
+Z13 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z14 !s108 1785410990.000000
+Z15 !s107 /home/cl4/workings/uart sim/uart.v|
+Z16 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home/cl4/workings/uart sim/uart.v|
+!i113 0
+Z17 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R5
+vuart_fifo
+R7
+!i10b 1
+!s100 HOI[6BFDU7_Wf`MNNgjhX0
+IZWS>_jRERXi<9`@E]JO`:1
+R8
+R9
+R10
+R11
+!i122 5
+L0 39 55
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R5
+vuart_rx
+R7
+!i10b 1
+!s100 CXO3?zAeagdN[?hNk51ef0
+ImMi@FgOCjhDl7W]I[NB9R0
+R8
+R9
+R10
+R11
+!i122 5
+L0 204 135
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R5
+vuart_tb
+R7
+!i10b 1
+!s100 T9Mh]_]>GnC;YRhf51S^?2
+IHhz;bkhSOL>AaE]FbQmaX1
+R8
+w1785410982
+8/home/cl4/workings/uart sim/uart_tb.v
+F/home/cl4/workings/uart sim/uart_tb.v
+!i122 6
+L0 3 468
+R12
+R13
+r1
+!s85 0
+31
+R14
+!s107 /home/cl4/workings/uart sim/uart_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home/cl4/workings/uart sim/uart_tb.v|
+!i113 0
+R17
+R5
+vuart_top
+R7
+!i10b 1
+!s100 fzA<A0fLS?FLh?XBfHf`L3
+I]3ZfGV1hOME945>kC9B>70
+R8
+R9
+R10
+R11
+!i122 5
+L0 339 115
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R5
+vuart_tx
+R7
+!i10b 1
+!s100 <D6C2o[BkgG^LlBLWjWnY0
+ImM:[?Yn;C8M>9hmoVD@<]2
+R8
+R9
+R10
+R11
+!i122 5
+L0 95 108
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R5

@@ -1,0 +1,19 @@
+{/home/cl4/RTL_EX/uart sim/uart.v} {1 {vlog -work work -vopt -stats=none {/home/cl4/RTL_EX/uart sim/uart.v}
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+-- Compiling module baud_gen
+-- Compiling module uart_fifo
+-- Compiling module uart_tx
+-- Compiling module uart_rx
+-- Compiling module uart_top
+
+Top level modules:
+	uart_top
+
+} {} {}} {/home/cl4/RTL_EX/uart sim/uart_tb.v} {1 {vlog -work work -vopt -stats=none {/home/cl4/RTL_EX/uart sim/uart_tb.v}
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+-- Compiling module uart_tb
+
+Top level modules:
+	uart_tb
+
+} {} {}}
