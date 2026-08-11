@@ -686,5 +686,3 @@ minicom -D /dev/ttyUSB0 -b 115200
 - **No break detection.** A UART break condition (line held low for more than one frame) is not explicitly flagged.
 
 ---
-
-*Generated from source analysis of `uart.v` and `uart_tb.v`. Simulation environment: ModelSim/Questa 2021.2 (`sim.mpf`). Open-source alternative: Icarus Verilog 11+.*
